@@ -1,0 +1,7 @@
+choiceEnv/
+venv/
+.env 
+media/
+__pycache__/
+*.pyc
+*.log 
