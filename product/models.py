@@ -1,10 +1,11 @@
 from django.db import models
-from autoslug import AutoSlugField 
+from autoslug import AutoSlugField
+from tinymce.models import HTMLField 
 
 
 class Product(models.Model):
     product_name = models.CharField(max_length=100)
-    description = models.TextField()
+    description = HTMLField()
     price = models.DecimalField(max_digits=10, decimal_places=2)
     quantity = models.IntegerField()
     image1=models.ImageField(upload_to="products/",blank=True,null=True)

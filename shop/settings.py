@@ -31,7 +31,8 @@ INSTALLED_APPS = [
     'rest_framework_simplejwt',
     'product',
     'django_filters',
-    'order'
+    'order',
+    'tinymce'
 ]
 
 MIDDLEWARE = [

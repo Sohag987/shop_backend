@@ -11,6 +11,7 @@ from rest_framework_simplejwt.views import (
 from product.views import allProductView,SingleProductView
 
 urlpatterns = [
+    path('tinymce/', include('tinymce.urls')),
     path('admin/', admin.site.urls),
     path('register/', registerAPIview.as_view()),
     path('userupdate/', UpdateAPIview.as_view()),
