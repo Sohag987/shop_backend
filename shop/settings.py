@@ -14,7 +14,7 @@ SECRET_KEY = os.getenv('SECRET_KEY')
 
 DEBUG = os.getenv('DEBUG', 'True') == 'True'
 
-ALLOWED_HOSTS = os.getenv('ALLOWED_HOSTS', 'localhost').split(',')
+ALLOWED_HOSTS = ["good-choice.shop","www.good-choice.shop","admin.good-choice.shop","127.0.0.1"]
 
 
 
@@ -146,3 +146,24 @@ DEFAULT_FROM_EMAIL  = os.getenv('EMAIL_HOST_USER')
 # celery config
 CELERY_BROKER_URL = "redis://127.0.0.1:6379/0"
 CELERY_RESULT_BACKEND ="redis://127.0.0.1:6379/0"
+
+
+# Production  special 
+CSRF_TRUSTED_ORIGINS = [
+    "https://good-choice.shop",
+    "https://www.good-choice.shop",
+]
+
+SESSION_COOKIE_SECURE = True
+CSRF_COOKIE_SECURE = True
+
+
+SECURE_SSL_REDIRECT = True
+
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+CORS_ALLOWED_ORIGINS = [
+    "https://good-choice.shop",
+    "https://www.good-choice.shop",
+]
+
+CORS_ALLOW_CREDENTIALS = True
